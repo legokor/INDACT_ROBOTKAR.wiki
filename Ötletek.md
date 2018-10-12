@@ -1,0 +1,1 @@
+* Meglévő golyósorsó felhasználása egy azt **asztalra helyezhető aktuátorho**z, ami a robotkart mozgatná ide-oda->két rendszer integrációja
