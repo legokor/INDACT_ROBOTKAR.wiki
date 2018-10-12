@@ -1,0 +1,2 @@
+Robotkar bekötése megjegyzések
+* esga
