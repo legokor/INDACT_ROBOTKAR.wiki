@@ -9,6 +9,7 @@ Milyen programokat használunk?
 - Github verziókövető rendszer (gyorstalpaló: https://www.youtube.com/watch?v=OOHnNx1M2aY)
 
 Tartalom:
+* [Rendszer áttekintése]8https://github.com/legokor/INDACT_ROBOTKAR/wiki/Rendszer-%C3%A1ttekint%C3%A9s)
 * [Robotkar megjegyzések](https://github.com/legokor/ROBOTKAR_STM/wiki/Robotkar-megjegyz%C3%A9sek) : A robotkar szerelése során felmerült kérdésekre lehetséges válaszok, illetve a konyhamegoldások jegyzéke
 * [Ötletek](https://github.com/legokor/ROBOTKAR_STM/wiki/%C3%96tletek) : A jövőben fejlesztésekre mindenféle ötletek gyűjteménye
 
