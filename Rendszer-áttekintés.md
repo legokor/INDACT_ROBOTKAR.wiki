@@ -28,3 +28,20 @@ PC:
 - interface STM #1-nek
 
 Felépítés és alkatrészek:
+
+forgatómotor: 
+megnevezés: MotorR1
+eszköz: [ZR20](https://www.isel.com/hu/zr20.html)
+vezérlő: [TB6600](http://caxtool.hu/tb6600_leptetomotor_verzerlo_controller_4a_942v_ttl_16_micro_step_cnc_1_tengely_upgraded_version_of_the_425786_stepper_motor_24771) _ellenörzésre szorul_
+
+függőleges mozgásért felelős motor (ami a robot tetején van):
+megnevezés: MotorPVertical
+eszköz: [60HS67, NEMA23 type](https://www.cncpart.hu/elektronika/leptetomotor/leptetomotor232128)
+vezérlő: [Pico Drive](https://www.cncpart.hu/picodrive-leptetomotor-vezerlo)
+
+vízszintes mozgásért felelős motor (ami a vízszintes tengelyen van):
+megnevezés: MotorPHorizontal
+eszköz: [60HS67, NEMA23 type](https://www.cncpart.hu/elektronika/leptetomotor/leptetomotor232128)
+vezérlő: [Pico Drive](https://www.cncpart.hu/picodrive-leptetomotor-vezerlo)
+
+Megfogó:
