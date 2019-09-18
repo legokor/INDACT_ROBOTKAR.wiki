@@ -47,5 +47,5 @@ Felügyelő mikrokontroller, feladata a következők:
 
 
 **Megfogó**:
-Emberi kézhez hasonló szerkezet. 5 ujjas, 3 szervomotorral vezérelve, külön-külön a nagyujj//mutató- és középsőujj//gyürüs- és kisujj
-3D nyomtatással készített, szilárd kontaktos mozgatási mechanikával (értsd: nincs bowden sem rugó/gumi)
+- Emberi kézhez hasonló szerkezet. 5 ujjas, 3 szervomotorral vezérelve, külön-külön a nagyujj//mutató- és középsőujj//gyürüs- és kisujj
+- 3D nyomtatással készített, szilárd kontaktos mozgatási mechanikával (értsd: nincs bowden sem rugó/gumi)
