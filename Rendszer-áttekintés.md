@@ -45,6 +45,7 @@ Felügyelő mikrokontroller, feladata a következők:
 - eszköz: [60HS67, NEMA23 type](https://www.cncpart.hu/elektronika/leptetomotor/leptetomotor232128)
 - vezérlő: [Pico Drive](https://www.cncpart.hu/picodrive-leptetomotor-vezerlo)
 
+
 **Megfogó**:
 Emberi kézhez hasonló szerkezet. 5 ujjas, 3 szervomotorral vezérelve, külön-külön a nagyujj//mutató- és középsőujj//gyürüs- és kisujj
 3D nyomtatással készített, szilárd kontaktos mozgatási mechanikával (értsd: nincs bowden sem rugó/gumi)
