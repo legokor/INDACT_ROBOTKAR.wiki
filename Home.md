@@ -2,6 +2,10 @@ Welcome to the ROBOTKAR_STM wiki!
 
 Ez a repo. a Lego kör INDACT csapat, robotkar projektjének az információit tartalmazza.
 
+Milyen robotkar?
+A robotkart tanuló mérnökhallgatók tervezték, gyártották és rakták össze, fejlesztése jelenleg is folyamatban van. A projekt célja, hogy élvezetes és látványos módon tanuljunk mechanika, robotika, HW tervezés/gyártás és mikrokontroller programozás témakörökben. 
+A robotkar egy hengerkoordináta-rendszerben mozgó RTT típusú kar. Végén egy aktuátorral, ami jelen esetben egy megfogó. Közeli célunk a régi megfogó lecserélése és egy emberi kézről mintázott, szervomotorokkal működtetett beavatkozó készítése.
+
 Milyen programokat használunk?
 - fejlesztőkörnyezet: **AC6** (https://www.st.com/en/development-tools/sw4stm32.html, regisztráció+JAVA kell hozzá) vagy uVision Keil
 - **ST-Link V2.1** driver (AC6-tal együtt jön)
