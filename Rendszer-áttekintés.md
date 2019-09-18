@@ -4,7 +4,7 @@ A projekt és a rendszer felépítésének távlati célja.
 Egy hengerkoordináta-rendszerben dolgozó robotkar készítése, kéz-szerű megfogóval. A robot két mikrokontroller segítségével működik, valamint egy PC-vel kommunikál. Mindkét mikrokontroller 1-1 STM vezérlő, típusuk és feladatok azonban különböző.
 
 
-# Felépítés és alkatrészek:
+## Felépítés és alkatrészek:
 
 **STM #1** ([STM32F429ZI] (https://www.st.com/en/microcontrollers-microprocessors/stm32f429zi.html):
 Felel a motorok vezérléséért, a perifériák kezeléséért, kommunikál a másik STM-mel és a PC-vel. 
