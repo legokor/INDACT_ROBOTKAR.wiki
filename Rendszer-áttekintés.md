@@ -33,7 +33,7 @@ Felügyelő mikrokontroller, feladata a következők:
 **forgatómotor**: 
 - megnevezés: MotorR1
 - eszköz: [ZR20](https://www.isel.com/hu/zr20.html)
-- vezérlő: [TB6600](http://caxtool.hu/tb6600_leptetomotor_verzerlo_controller_4a_942v_ttl_16_micro_step_cnc_1_tengely_upgraded_version_of_the_425786_stepper_motor_24771) _ellenörzésre szorul_
+- vezérlő: [Microstep M542](http://www.leadshine.com/UploadFile/Down/M542d.pdf)
 
 **függőleges** mozgásért felelős motor (ami a robot tetején van):
 - megnevezés: MotorPVertical
